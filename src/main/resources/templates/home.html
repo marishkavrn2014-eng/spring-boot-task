@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Home</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<div class="card">
+    <h1>Welcome, <span th:text="${email}"></span></h1>
+    <p>Permissions:
+        <span th:each="a : ${authorities}" th:text="${a.authority}" class="tag"></span>
+    </p>
+    <ul>
+        <li><a th:href="@{/info}">/info</a> (VIEW_INFO)</li>
+        <li><a th:href="@{/admin}">/admin</a> (VIEW_ADMIN)</li>
+        <li><a th:href="@{/blocked-users}">/blocked-users</a> (VIEW_ADMIN)</li>
+        <li><a th:href="@{/about}">/about</a> (public)</li>
+    </ul>
+    <p><a th:href="@{/logout}">Logout</a></p>
+</div>
+</body>
+</html>
+
