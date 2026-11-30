@@ -47,3 +47,9 @@ bin/
 /dist/
 /nbdist/
 /.nb-gradle/
+
+# Gradle
+.gradle/
+build/
+init.zip
+tmpinit/
